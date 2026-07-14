@@ -1,0 +1,30 @@
+# ===== Godot 本地缓存（导入/uid 缓存，巨量且可重建，匹配任意层级）=====
+.godot/
+
+# Godot 编辑残留临时文件
+*.tmp
+
+# 裁剪前图片备份（不应入库）
+/godot/assets/images_backup_before_crop/
+
+# ===== 依赖与构建产物 =====
+/node_modules/
+/dist/
+/web_export/
+
+# ===== 废弃 Vue 版源码（已弃用，仅保留构建配置文本）=====
+/src/
+
+# ===== 备份与导出日志 =====
+*.zip
+*_export.log
+
+# ===== 工具私有记忆 =====
+/.workbuddy/
+
+# ===== 临时 AI 生成素材与误建文件 =====
+Cinematic_*.png
+/nul
+
+# ===== 大型说明文档（Hackathon PDF）=====
+*.pdf

@@ -1,0 +1,37 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="庆和楼"
+config/description="AI对话+经营+剧情的烹饪游戏"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+EventBus="*res://scripts/autoload/EventBus.gd"
+PlayerManager="*res://scripts/autoload/PlayerManager.gd"
+GameManager="*res://scripts/autoload/GameManager.gd"
+CustomerManager="*res://scripts/autoload/CustomerManager.gd"
+RecipeManager="*res://scripts/autoload/RecipeManager.gd"
+StoryManager="*res://scripts/autoload/StoryManager.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
